@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EMUPIA · 法律文件</title>
+<style>
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    font: 16px/1.75 -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB",
+          "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+    color: #1a1a1a; background: #fff; -webkit-font-smoothing: antialiased;
+  }
+  a { text-decoration: none; color: inherit; }
+  .wrap { max-width: 1080px; margin: 0 auto; padding: 0 28px; }
+
+  .logo { font-size: 19px; font-weight: 800; letter-spacing: -.02em; white-space: nowrap; }
+  .logo .e { color: #e8402a; } .logo .m { color: #f09b1b; }
+  .logo .u { color: #66b32e; } .logo .p { color: #2e9bb3; }
+  .logo .i { color: #7b4fbf; } .logo .a { color: #e05a9a; }
+  .logo .cn { color: #1a1a1a; }
+
+  header {
+    border-bottom: 1px solid #ececec; background: #fff;
+    position: sticky; top: 0; z-index: 10;
+  }
+  header .wrap { height: 60px; display: flex; align-items: center; justify-content: space-between; }
+  nav { display: flex; align-items: center; gap: 30px; }
+  nav a { font-size: 14px; color: #555; }
+  nav a:hover { color: #1a1a1a; }
+  .btn-nav {
+    background: #1a1a1a; color: #fff !important;
+    padding: 9px 18px; border-radius: 8px; font-size: 14px; font-weight: 600;
+  }
+  .btn-nav:hover { background: #333; }
+
+  .hero { text-align: center; padding: 116px 0 112px; }
+  .hero h1 { margin: 0; font-size: 62px; line-height: 1.15; font-weight: 800; letter-spacing: -.035em; }
+  .hero .lead { margin: 30px auto 0; max-width: 620px; font-size: 17px; color: #666; line-height: 1.9; }
+  .hero .lead b { color: #1a1a1a; font-weight: 600; }
+  .actions { margin-top: 40px; display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+  .btn {
+    display: inline-flex; flex-direction: column; align-items: flex-start; justify-content: center;
+    min-width: 158px; height: 62px; padding: 0 22px; border-radius: 9px;
+    color: #fff; font-size: 15px; font-weight: 600; line-height: 1.25; transition: transform .15s, opacity .15s;
+  }
+  .btn small { font-size: 11px; font-weight: 400; opacity: .82; margin-top: 3px; }
+  .btn:hover { transform: translateY(-2px); opacity: .93; }
+  .btn-dark { background: #1a1a1a; }
+  .btn-purple { background: #6b46e5; }
+  .btn-blue { background: #2563eb; }
+  .langline { margin-top: 34px; font-size: 12.5px; color: #a5a5a5; letter-spacing: .04em; }
+
+  .dark { background: #1a1a1a; color: #fff; padding: 104px 0; }
+  .dark .head { display: grid; grid-template-columns: 1.1fr 1fr; gap: 48px; align-items: start; margin-bottom: 70px; }
+  .dark h2 { margin: 0; font-size: 46px; line-height: 1.22; font-weight: 800; letter-spacing: -.03em; }
+  .dark .head p { margin: 6px 0 0; color: #9a9a9a; font-size: 15px; line-height: 2; }
+  .rows { border-top: 1px solid #333; }
+  .row {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 48px;
+    padding: 34px 0 30px; border-bottom: 1px solid #333; transition: padding-left .2s;
+  }
+  .row:hover { padding-left: 10px; }
+  .row h3 { margin: 0; font-size: 27px; font-weight: 700; letter-spacing: -.01em; }
+  .row h3 em { font-style: normal; color: #7d7d7d; font-size: 15px; font-weight: 400; margin-left: 12px; }
+  .row .desc { color: #9a9a9a; font-size: 14.5px; line-height: 1.9; }
+  .row .spec { margin-top: 14px; color: #5f5f5f; font-size: 12px; letter-spacing: .05em; }
+  .row .go { display: inline-block; margin-top: 16px; color: #fff; font-size: 14px; border-bottom: 1px solid #666; padding-bottom: 2px; }
+  .row .go:hover { border-color: #fff; }
+
+  footer { background: #1a1a1a; color: #6f6f6f; padding: 0 0 60px; font-size: 12.5px; }
+  footer .wrap { border-top: 1px solid #2c2c2c; padding-top: 26px; display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+  footer a { color: #9a9a9a; }
+  footer a:hover { color: #fff; }
+
+  @media (max-width: 760px) {
+    nav a:not(.btn-nav) { display: none; }
+    .hero { padding: 80px 0 76px; }
+    .hero h1 { font-size: 40px; }
+    .hero .lead { font-size: 15px; }
+    .dark { padding: 72px 0; }
+    .dark h2 { font-size: 33px; }
+    .dark .head, .row { grid-template-columns: 1fr; gap: 18px; }
+    .dark .head { margin-bottom: 44px; }
+    .row h3 { font-size: 23px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="index.html"><span class="e">E</span><span class="m">M</span><span class="u">U</span><span class="p">P</span><span class="i">I</span><span class="a">A</span></a>
+    <nav>
+      <a href="privacy-policy.html">隐私政策</a>
+      <a href="terms.html">服务条款</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <h1>EMUPIA 法律文件</h1>
+    <p class="lead">一份讲清数据如何留存，一份讲清使用边界。<br><b>简体中文 / 繁體中文 / 日本語 / English</b>，四种语言，随时切换。</p>
+    <div class="actions">
+      <a class="btn btn-dark" href="privacy-policy.html">隐私政策<small>Privacy Policy</small></a>
+      <a class="btn btn-purple" href="terms.html">服务条款<small>Terms of Service</small></a>
+    </div>
+    <div class="langline">本页为 App Store 审核所需的公开法务文件 · 内容与应用内完全一致</div>
+  </div>
+</section>
+
+<section class="dark">
+  <div class="wrap">
+    <div class="head">
+      <h2>两份文件。<br>说清楚。<br>不藏话。</h2>
+      <p>我们不设账号、不收集你的个人信息，也不附带任何游戏文件。<br>这两份文档把「我们做什么、不做什么」写成白纸黑字，<br>你在应用内「设置 → 关于 → 隐私政策 / 服务条款」也能随时打开。</p>
+    </div>
+    <div class="rows">
+      <a class="row" href="privacy-policy.html">
+        <h3>隐私政策 <em>Privacy Policy</em></h3>
+        <div>
+          <div class="desc">数据只存在你的手机里：导入的 ROM、存档、封面与设置，全部留在应用沙盒内，不上传、不同步，卸载即删除。无论你身处哪个地区，包括加利福尼亚州，我们都不会出售你的个人信息。</div>
+          <div class="spec">最后更新 2026-12-12 · 4 语言</div>
+          <span class="go">阅读隐私政策 →</span>
+        </div>
+      </a>
+      <a class="row" href="terms.html">
+        <h3>服务条款 <em>Terms of Service</em></h3>
+        <div>
+          <div class="desc">本应用只是模拟器运行环境，不提供、不分发任何游戏文件或 BIOS，也没有下载入口。你运行的所有游戏都需自行提供并确保合法持有；VIP 订阅的价格、续订与取消方式也在其中写清。</div>
+          <div class="spec">最后更新 2026-12-11 · 4 语言</div>
+          <span class="go">阅读服务条款 →</span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 EMUPIA · 保留所有权利</span>
+    <span><a href="privacy-policy.html">隐私政策</a> &nbsp;·&nbsp; <a href="terms.html">服务条款</a></span>
+  </div>
+</footer>
+
+</body>
+</html>
