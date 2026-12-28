@@ -25,7 +25,7 @@ function applyLanguage(){
 select.onchange=()=>{lang=+select.value;write('language',lang);localize()};
 
 // The launch instant is shared across all locales, including tabs left open overnight.
-const storeLaunch=Date.parse('2027-01-17T00:00:00+08:00');
+const storeLaunch=Date.parse('2027-01-01T00:00:00+08:00');
 const storeURL='https://apps.apple.com/app/id6851481330';
 const comingSoon=[
  'Not yet available on the App Store. Stay tuned!',
